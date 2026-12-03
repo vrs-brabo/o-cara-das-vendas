@@ -28,7 +28,8 @@ jobs:
           mkdir -p dist
           mv "$ZIP" dist/
 
-          cp -a /tmp/skill/o-cara-das-vendas/. .
+          SKILL_DIR=$(dirname "$(find /tmp/skill -type f -name "SKILL.md" -print -quit)")
+cp -a "$SKILL_DIR/." .
 
       - name: Salvar arquivos no GitHub
         run: |
