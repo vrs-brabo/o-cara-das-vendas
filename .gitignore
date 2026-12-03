@@ -1,0 +1,21 @@
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Arquivos temporários e logs
+*.log
+*.tmp
+.cache/
+.DS_Store
+Thumbs.db
+
+# Ambientes e dependências locais
+.venv/
+venv/
+node_modules/
+__pycache__/
